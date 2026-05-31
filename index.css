@@ -1,0 +1,47 @@
+/* GLOBAL STYLE */
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: linear-gradient(135deg, #0f172a, #111827);
+  color: white;
+}
+
+/* smooth fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* chat bubble animation */
+.message {
+  animation: fadeIn 0.25s ease-in-out;
+  transition: all 0.2s ease-in-out;
+}
+
+/* hover effect */
+.message:hover {
+  transform: scale(1.01);
+}
+
+/* input glow */
+input:focus {
+  outline: none;
+  box-shadow: 0 0 10px rgba(99, 102, 241, 0.6);
+  transition: 0.2s;
+}
+
+/* button animation */
+button {
+  transition: all 0.2s ease-in-out;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: #6366f1 !important;
+}

@@ -1,0 +1,207 @@
+/* ==========================
+   GLOBAL
+========================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0b0f14;
+  color: white;
+  font-family: Inter, sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ==========================
+   ABOUT PAGE
+========================== */
+
+.about-page {
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+
+  background:
+    radial-gradient(
+      circle at top,
+      #111827,
+      #0b0f14
+    );
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.hero {
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+
+  padding: 40px;
+}
+
+/* ==========================
+   LOGO
+========================== */
+
+.logo {
+  font-size: 72px;
+  font-weight: 900;
+
+  margin-bottom: 25px;
+
+  animation: floatLogo 4s infinite ease-in-out;
+}
+
+.logo-rag {
+  color: #ffffff;
+}
+
+.logo-doc {
+  color: #9ca3af;
+}
+
+@keyframes floatLogo {
+
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+/* ==========================
+   TITLE
+========================== */
+
+.hero h1 {
+  font-size: 52px;
+
+  margin-bottom: 20px;
+
+  max-width: 900px;
+}
+
+/* ==========================
+   DESCRIPTION
+========================== */
+
+.hero p {
+  max-width: 800px;
+
+  color: #9ca3af;
+
+  line-height: 1.8;
+
+  font-size: 20px;
+
+  margin-bottom: 40px;
+}
+
+/* ==========================
+   BUTTON
+========================== */
+
+.start-btn {
+  padding: 16px 34px;
+
+  border: none;
+
+  border-radius: 14px;
+
+  font-size: 18px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  color: white;
+
+  background: linear-gradient(
+    135deg,
+    #1f2937,
+    #374151
+  );
+
+  transition: 0.3s ease;
+}
+
+.start-btn:hover {
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.4);
+
+  background: linear-gradient(
+    135deg,
+    #374151,
+    #4b5563
+  );
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+.footer {
+  text-align: center;
+
+  padding: 18px;
+
+  border-top: 1px solid #1f2937;
+
+  background: #0f172a;
+
+  color: #6b7280;
+}
+
+.footer a {
+  color: #9ca3af;
+  margin-left: 6px;
+}
+
+.footer a:hover {
+  color: white;
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width: 768px) {
+
+  .logo {
+    font-size: 48px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .start-btn {
+    width: 100%;
+  }
+}
